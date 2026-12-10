@@ -1,2 +1,2 @@
 # test
-frist account repo
+this is my frist project repo
